@@ -1,4 +1,4 @@
-## Plugin overview
+## Sprite3D plugin overview
 
 "Sprite3D" plugin features display of arbitrary sprites with various transformations in your game, and playing OGG Theora videos on these sprites in a non-blocking manner.
 
@@ -28,6 +28,8 @@ Video features:
 * Potentially cross-platform, while "Direct3D" was Windows-only.
 
 This plugin currently maintains **100% script compatibility** with "Direct3D" plugin, so that the games made with the old plugins could work with the new one even without recompilation.
+
+See also: [Sprite3D API](Sprite3D-API)
 
 ## Basic usage
 
@@ -141,5 +143,4 @@ Now, let's look at the couple of quick script examples.
         video = null;
     }
 
-Please continue to the plugin API description:
-Link
+Please continue to the [Sprite3D API description](Sprite3D-API).
