@@ -7,13 +7,12 @@
 General features:
 * Supports only 32-bit games.
 * Supports Direct3D and OpenGL game renderers. Cannot be used in Software mode (fails to start).
-* May be built and run on multiple platforms where OpenGL is supported. Currently configured to be built on Linux, but may be updated to build on e.g. BSD, MacOSX and Android.
+* May be built and run on multiple platforms where OpenGL is supported. Currently configured to be built on Windows and Linux, but may be updated to build on e.g. BSD, MacOSX and Android.
 
 Sprite features:
 * Sprites are created at will, and don't depend on any built-in AGS objects (you may think of them as your own custom objects).
 * Sprites may be created based on the game sprites, or loaded from PNG files on disk in the game's directory.
-* Sprites may be repositioned, scaled and rotated.
-* Sprites may be colored (tinted) and have partial transparency (alpha).
+* Sprites may be repositioned, scaled and rotated, applied color effects and have partial transparency (alpha).
 * Sprites may be attached to other sprites in a parent-child relationship.
 * Sprites are displayed on several layers, in-between engine's own render layers: over the room background, over the whole room, over GUI, and finally over the mouse cursor.
 
