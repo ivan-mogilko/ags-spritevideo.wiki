@@ -1,6 +1,6 @@
-## Factory functions
+## D3D factory functions
 
-The `D3D` struct contains functions for setting up global parameters and creating sprites.
+The `D3D` struct contains functions for setting up global parameters and creating sprites. All of these are static, which means that you don't need to create any "D3D" object, but call them from the `D3D` type itself.
 
 **`static void D3D.SetLoopsPerSecond(int loops)`**<br>
 Tells the plugin how many game loops pass in one second. The plugin needs to know the game speed, for example, when autoplaying video clips. The most frequent use is:
@@ -33,7 +33,7 @@ D3D_Filtering specifies the texture filtering method used for rendering a D3D_Sp
 
 Use FilterLinear for smooth filtering and FilterNearest if you want the texture to look sharp.
 
-**`D3D_RenderStage`**<br>
+**`enum D3D_RenderStage`**<br>
 D3D_RenderStage specifies the stage at which the object should be rendered:
 
 - eD3D_StageBackground - Rendered over the background.
@@ -41,7 +41,7 @@ D3D_RenderStage specifies the stage at which the object should be rendered:
 - eD3D_StageGUI - Rendered over overlays and GUIs.
 - eD3D_StageScreen - Rendered over the mouse cursor.
 
-**`D3D_RelativeTo`**<br>
+**`enum D3D_RelativeTo`**<br>
 D3D_RelativeTo specifies how the coordinates of the objects should be interpreted, as relative to the room or to the screen:
 
 - eD3D_RelativeToRoom
@@ -49,7 +49,7 @@ D3D_RelativeTo specifies how the coordinates of the objects should be interprete
 
 ## D3D_Sprite functions and properties
 
-D3D_Sprite represents a texture that can be drawn onto the screen. Attributes and methods relating to updating the sprite (`isEnabled`, `isAutoUpdated`, `Update()`) are not relevant for D3D_Sprite but are used in some classes that inherit these attributes and methods from D3D_Sprite (e.g. D3D_Video).
+`D3D_Sprite` represents a texture that can be drawn onto the screen. Attributes and methods relating to updating the sprite (`isEnabled`, `isAutoUpdated`, `Update()`) are not relevant for D3D_Sprite but are used in some classes that inherit these attributes and methods from D3D_Sprite (e.g. D3D_Video).
 
 **`bool isEnabled`**<br>
 Can the sprite be automatically updated. Default: true.<br>
@@ -165,7 +165,7 @@ Is only useful if `isAutoRendered` property is false.
 
 ## D3D_Video functions and properties
 
-D3D_Video represents a Theora video clip. **Audio is currently not supported.**
+`D3D_Video` represents a Theora video clip. **Audio is currently not supported.**
 
 D3D_Video inherits all the attributes and methods from D3D_Sprite and provides a few extra ones that concern video playback.
 
