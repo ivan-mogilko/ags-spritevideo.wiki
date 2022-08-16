@@ -1,6 +1,6 @@
-## Sprite3D plugin overview
+## SpriteVideo plugin overview
 
-"Sprite3D" plugin features display of arbitrary sprites with various transformations in your game, and playing OGG Theora videos on these sprites in a non-blocking manner.
+"SpriteVideo" plugin features display of arbitrary sprites with various transformations in your game, and playing OGG Theora videos on these sprites in a non-blocking manner.
 
 **WARNING:** at the moment videos are played without any sound, plugin only displays video frames.
 
@@ -22,13 +22,13 @@ Video features:
 * Video sprite acts precisely like the regular sprite: may be repositioned, scaled, rotated, attached to other sprites, and so on.
 * **Playing sound track is not supported at the moment.**
 
-"Sprite3D" plugin is a successor of the older "Direct3D" plugin, made by Aki Ahonen (aka AJA). The difference between at this moment are:
-* "Sprite3D" supports Direct3D and OpenGL renderers, while "Direct3D" was limited to Direct3D renderer (hence the title).
+"SpriteVideo" plugin is a successor of the older "Direct3D" plugin, made by Aki Ahonen (aka AJA). The difference between at this moment are:
+* "SpriteVideo" supports Direct3D and OpenGL renderers, while "Direct3D" was limited to Direct3D renderer (hence the title).
 * Potentially cross-platform, while "Direct3D" was Windows-only.
 
 This plugin currently maintains **100% script compatibility** with "Direct3D" plugin, so that the games made with the old plugins could work with the new one even without recompilation.
 
-See also: [Sprite3D API](Sprite3D-API)
+See also: [SpriteVideo API](SpriteVideo-API)
 
 ## Basic usage
 
@@ -142,4 +142,4 @@ Now, let's look at the couple of quick script examples.
         video = null;
     }
 
-Please continue to the [Sprite3D API description](Sprite3D-API).
+Please continue to the [SpriteVideo API description](SpriteVideo-API).
